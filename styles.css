@@ -1,0 +1,25 @@
+body {
+   background-color: blue; /* Define a cor de fundo de toda a página como azul */
+}
+
+#titulo {
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte do texto; se Arial não existir, tenta Helvetica e depois qualquer fonte sans-serif disponível */
+    font-size: 25px; /* Define o tamanho do texto em pixels */
+    text-align: center; /* Centraliza o texto horizontalmente dentro do elemento */
+}
+
+#quadro {
+    color:white;
+    display: flex; /* Transforma a div em um container flexível, permitindo organizar os elementos filhos facilmente */
+    justify-content: center; /* Alinha horizontalmente todos os elementos filhos no centro da div */
+    align-items: center; /* Alinha verticalmente todos os elementos filhos no centro da div */
+    flex-direction: column; /* Organiza os elementos filhos em coluna (um embaixo do outro) em vez de linha */
+    gap: 10px; /* Define um espaço de 20px entre cada elemento filho da div, sem precisar usar margin individual */
+    font-size: 30px; /* Define o tamanho do texto dentro da div para 30 pixels */
+    text-align: center; /* Centraliza horizontalmente o texto dentro de cada elemento filho da div */
+    background-color: black; /* Define o fundo da div como preto */
+    margin: 50px; /* Cria um espaço externo de 50px ao redor da div, separando-a de outros elementos ou da borda da página */
+    height: 400px; /* Define a altura da div como 400 pixels */
+    padding: 30px; /* Cria um espaço interno de 50px entre a borda da div e seus elementos filhos */
+    border-radius: 40px; /* Arredonda as bordas da div, dando um efeito de cantos arredondados */
+}
